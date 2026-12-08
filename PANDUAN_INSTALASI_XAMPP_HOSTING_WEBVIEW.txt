@@ -1,0 +1,61 @@
+======================================================================
+SIMPAUD CERIA v2 - SISTEM INFORMASI PAUD TERPADU (PIESA-STYLE)
+Panduan Instalasi XAMPP Lokal, Hosting cPanel & Aplikasi Android WebView
+======================================================================
+
+A. CARA INSTALL & DEMO DI XAMPP (KOMPUTER LOKAL)
+----------------------------------------------------------------------
+1. Ekstrak folder `simpaud` dari file ZIP ke dalam folder:
+   C:\xampp\htdocs\simpaud
+2. Jalankan XAMPP Control Panel -> Start [Apache] dan [MySQL].
+3. Buka browser dan akses: http://localhost/phpmyadmin
+4. Klik tab "Import" -> Pilih file `simpaud/database.sql` -> Klik "Go / Import".
+   (Database `simpaud_db` dan seluruh tabel + data demo otomatis dibuat).
+5. Buka browser dan akses aplikasi di:
+   http://localhost/simpaud
+6. Akun Demo Default (Password semua akun: 123456):
+   - Operator / Admin Utama : admin
+   - Kepala Sekolah         : kepsek
+   - Bendahara              : bendahara
+   - Wali Kelas             : walikelas
+   - Guru Fulltime          : guru1
+   - Guru Part-Time (Sel/Kam): guru_parttime
+   - Orang Tua (Mobile UI)  : ortu_aisyah  atau  ortu_rayyan
+
+CATATAN PRESENSI QR DI XAMPP vs HOSTING:
+- Di XAMPP lokal (http://localhost), tersedia tombol "Simulasi Datang/Pulang (XAMPP)"
+  agar Anda bisa mengetes alur presensi & konversi gaji tanpa terkendala HTTPS/GPS PC.
+- Saat sudah di-upload ke Hosting (HTTPS aktif), kamera HP (html5-qrcode) dan GPS
+  Geolocation (validasi jarak meter Haversine) otomatis berjalan penuh & akurat!
+
+B. CARA UPLOAD KE HOSTING (cPanel / Rumahweb / Niagahoster)
+----------------------------------------------------------------------
+1. Pastikan domain/subdomain Anda sudah aktif SSL (HTTPS://) agar fitur Kamera QR
+   dan GPS lokasi pada HP Guru berjalan mulus.
+2. Buat Database MySQL & User Database di cPanel -> MySQL Databases.
+3. Import file `database.sql` ke database hosting via phpMyAdmin.
+4. Upload semua isi folder `simpaud` ke `public_html/` (atau folder subdomain).
+5. Edit file `config/db.php`, ubah $DB_NAME, $DB_USER, dan $DB_PASS sesuai cPanel.
+6. Pastikan folder `uploads/` (dan subfoldernya) memiliki permission 755/775 agar
+   upload logo, PDF RKT/RKAT, bukti izin, dan foto karya siswa berjalan lancar.
+
+C. CARA BUNGKUS AKUN ORANG TUA MENJADI APLIKASI ANDROID (WEBVIEW)
+----------------------------------------------------------------------
+Tampilan akun role `ortu` sudah dirancang khusus Mobile-First dengan Bottom Navigation Bar.
+Untuk menjadikannya aplikasi Android APK sederhana di Android Studio:
+1. Buat project baru "Empty Views Activity" (Java/Kotlin).
+2. Tambahkan izin internet di AndroidManifest.xml:
+   <uses-permission android:name="android.permission.INTERNET" />
+3. Pada activity_main.xml tambahkan komponen <WebView android:id="@+id/webView" ... />
+4. Pada MainActivity.java arahkan ke URL hosting Anda:
+   WebView wv = findViewById(R.id.webView);
+   wv.getSettings().setJavaScriptEnabled(true);
+   wv.getSettings().setDomStorageEnabled(true);
+   wv.setWebViewClient(new WebViewClient());
+   wv.loadUrl("https://paud-anda.sch.id/login.php");
+
+D. TEMPLATE IMPORT MASSAL DATA SISWA
+----------------------------------------------------------------------
+Gunakan file `template_import_siswa.xlsx` (atau `.csv`) yang sudah tersedia di
+dalam folder utama proyek ini (atau unduh langsung dari menu Data Siswa -> Import Massal).
+Sistem sudah dilengkapi parser Excel `.xlsx` murni PHP tanpa perlu install Composer!

@@ -1,0 +1,4 @@
+﻿NIS,NISN,Nama Lengkap Siswa,Jenis Kelamin (L/P),Tempat Lahir,Tanggal Lahir (YYYY-MM-DD),Nama Kelas,Nama Ayah,Nama Ibu,No HP Orang Tua,Alamat,Username Ortu (Opsional),Password Ortu (Default: 123456)
+2026001,3201000001,Aisyah Humaira Putri,P,Malang,2021-05-12,TK A Bintang,Ahmad Fauzi,Siti Aminah,081234567801,Jl. Mawar No. 10 Malang,ortu_aisyah,123456
+2026002,3201000002,Muhammad Rayyan Alfarizi,L,Malang,2020-08-21,TK B Pelangi,Budi Santoso,Rina Kartika,081234567802,Jl. Melati No. 5 Malang,ortu_rayyan,123456
+2026003,3201000003,Kanza Azzahra,P,Batu,2022-02-14,KB Ceria,Dedi Kurniawan,Lestari Dewi,081234567803,Perum Griya Indah Blok B2,ortu_kanza,123456

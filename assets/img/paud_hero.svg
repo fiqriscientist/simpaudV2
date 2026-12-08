@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE5EC"/>
+      <stop offset="55%" stop-color="#FFF5D6"/>
+      <stop offset="100%" stop-color="#D8F3DC"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF6B6B"/>
+      <stop offset="100%" stop-color="#EE5253"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="520" rx="28" fill="url(#sky)"/>
+  <!-- Sun -->
+  <circle cx="540" cy="86" r="42" fill="#FFD93D"/>
+  <circle cx="540" cy="86" r="56" fill="#FFD93D" opacity="0.25"/>
+  <!-- Clouds -->
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="120" cy="82" rx="44" ry="22"/>
+    <ellipse cx="152" cy="76" rx="34" ry="24"/>
+    <ellipse cx="88" cy="86" rx="28" ry="18"/>
+    <ellipse cx="360" cy="64" rx="38" ry="18"/>
+    <ellipse cx="388" cy="60" rx="28" ry="20"/>
+  </g>
+  <!-- Rainbow -->
+  <path d="M80 340 A240 240 0 0 1 560 340" fill="none" stroke="#FF6B6B" stroke-width="16" opacity="0.55"/>
+  <path d="M98 340 A222 222 0 0 1 542 340" fill="none" stroke="#FFD93D" stroke-width="16" opacity="0.6"/>
+  <path d="M116 340 A204 204 0 0 1 524 340" fill="none" stroke="#6BCB77" stroke-width="16" opacity="0.55"/>
+  <path d="M134 340 A186 186 0 0 1 506 340" fill="none" stroke="#4D96FF" stroke-width="16" opacity="0.5"/>
+  <!-- Hills -->
+  <ellipse cx="160" cy="460" rx="250" ry="100" fill="#95D5B2"/>
+  <ellipse cx="490" cy="470" rx="260" ry="110" fill="#74C69D"/>
+  <!-- School Building -->
+  <rect x="200" y="245" width="240" height="150" rx="14" fill="#FFFDF7" stroke="#E9ECEF" stroke-width="3"/>
+  <polygon points="180,252 320,165 460,252" fill="url(#roof)"/>
+  <circle cx="320" cy="215" r="20" fill="#FFD93D" stroke="#fff" stroke-width="4"/>
+  <rect x="292" y="315" width="56" height="80" rx="28" fill="#4D96FF"/>
+  <rect x="224" y="280" width="46" height="44" rx="10" fill="#A0E7E5" stroke="#fff" stroke-width="3"/>
+  <rect x="370" y="280" width="46" height="44" rx="10" fill="#A0E7E5" stroke="#fff" stroke-width="3"/>
+  <!-- Flag -->
+  <line x1="150" y1="215" x2="150" y2="395" stroke="#6C757D" stroke-width="5" stroke-linecap="round"/>
+  <rect x="150" y="220" width="52" height="17" fill="#E63946"/>
+  <rect x="150" y="237" width="52" height="17" fill="#FFFFFF"/>
+  <!-- Trees -->
+  <rect x="74" y="340" width="16" height="58" rx="6" fill="#A67C52"/>
+  <circle cx="82" cy="318" r="34" fill="#52B788"/>
+  <rect x="536" y="345" width="16" height="55" rx="6" fill="#A67C52"/>
+  <circle cx="544" cy="322" r="32" fill="#40916C"/>
+  <!-- Happy Kids Silhouettes/Characters -->
+  <g transform="translate(210,365)">
+    <circle cx="0" cy="0" r="18" fill="#FFD6A5"/>
+    <path d="M-16,-4 Q0,-26 16,-4" fill="#3D405B"/>
+    <circle cx="-6" cy="0" r="2.5" fill="#333"/>
+    <circle cx="6" cy="0" r="2.5" fill="#333"/>
+    <path d="M-5,7 Q0,12 5,7" fill="none" stroke="#E07A5F" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="-14" y="20" width="28" height="34" rx="12" fill="#FF6B6B"/>
+  </g>
+  <g transform="translate(430,365)">
+    <circle cx="0" cy="0" r="18" fill="#FFD6A5"/>
+    <path d="M-18,-2 Q0,-26 18,-2" fill="#5A189A"/>
+    <circle cx="-6" cy="0" r="2.5" fill="#333"/>
+    <circle cx="6" cy="0" r="2.5" fill="#333"/>
+    <path d="M-5,7 Q0,12 5,7" fill="none" stroke="#E07A5F" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="-14" y="20" width="28" height="34" rx="12" fill="#4ECDC4"/>
+  </g>
+  <!-- Stars & Shapes -->
+  <circle cx="110" cy="180" r="8" fill="#FF9F1C" opacity="0.8"/>
+  <circle cx="520" cy="195" r="10" fill="#FF6B6B" opacity="0.7"/>
+  <rect x="465" y="135" width="14" height="14" rx="4" transform="rotate(20 465 135)" fill="#4D96FF" opacity="0.8"/>
+  <text x="320" y="478" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="800" fill="#1B4332">Sistem Informasi PAUD Ceria &amp; Terpadu</text>
+</svg>
